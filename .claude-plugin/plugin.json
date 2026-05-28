@@ -1,0 +1,14 @@
+{
+  "name": "claude-vision",
+  "version": "0.1.0",
+  "description": "Da ojos a Claude Code: descubre webcams del sistema y captura imagenes para usarlas como entrada visual.",
+  "author": {
+    "name": "Ismael Leiva",
+    "email": "ismaleiva90@gmail.com",
+    "url": "https://github.com/isma90"
+  },
+  "homepage": "https://github.com/isma90/claude-vision",
+  "repository": "https://github.com/isma90/claude-vision",
+  "license": "MIT",
+  "keywords": ["vision", "camera", "webcam", "ffmpeg", "opencv", "mcp", "multimodal"]
+}

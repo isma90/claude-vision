@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local captures (never commit user images)
+captures/
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png
+
+# Local plugin data
+.bootstrap_done
+bootstrap.log
+.requirements.sha256
+
+# Editors
+.vscode/
+.idea/
+
+# Claude Code local state
+.omc/
+.claude/

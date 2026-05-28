@@ -1,0 +1,19 @@
+{
+  "name": "claude-vision",
+  "owner": {
+    "name": "Ismael Leiva",
+    "email": "ismaleiva90@gmail.com",
+    "url": "https://github.com/isma90"
+  },
+  "description": "Da ojos a Claude Code: descubre webcams y captura imagenes.",
+  "plugins": [
+    {
+      "name": "claude-vision",
+      "source": "./",
+      "description": "Webcam discovery & capture for Claude Code",
+      "version": "0.1.0",
+      "category": "vision",
+      "tags": ["camera", "webcam", "vision", "mcp"]
+    }
+  ]
+}

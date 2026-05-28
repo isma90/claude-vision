@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "claude-vision": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/server.py"],
+      "env": {
+        "CLAUDE_VISION_PLUGIN_ROOT": "${CLAUDE_PLUGIN_ROOT}",
+        "CLAUDE_VISION_DATA_DIR": "${CLAUDE_PLUGIN_DATA}"
+      }
+    }
+  }
+}
